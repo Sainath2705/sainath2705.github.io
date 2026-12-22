@@ -1,0 +1,433 @@
+store_name,city,state,product_name,category,price,quantity,revenue,sale_date
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,211,15825,2023-01-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,36,23220,2023-01-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,117,22230,2023-01-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,210,5250,2023-01-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,103,11330,2023-01-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,58,14790,2023-01-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,254,19050,2023-01-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,50,32250,2023-01-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,141,26790,2023-01-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,276,6900,2023-01-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,124,13640,2023-01-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,72,18360,2023-01-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,160,12000,2023-02-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,33,21285,2023-02-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,108,20520,2023-02-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,184,4600,2023-02-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,93,10230,2023-02-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,58,14790,2023-02-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,251,18825,2023-02-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,40,25800,2023-02-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,136,25840,2023-02-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,287,7175,2023-02-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,128,14080,2023-02-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,68,17340,2023-02-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,181,13575,2023-03-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,34,21930,2023-03-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,81,15390,2023-03-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,211,5275,2023-03-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,77,8470,2023-03-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,53,13515,2023-03-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,221,16575,2023-03-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,46,29670,2023-03-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,132,25080,2023-03-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,293,7325,2023-03-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,107,11770,2023-03-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,74,18870,2023-03-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,186,13950,2023-04-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,28,18060,2023-04-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,99,18810,2023-04-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,203,5075,2023-04-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,83,9130,2023-04-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,45,11475,2023-04-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,226,16950,2023-04-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,38,24510,2023-04-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,131,24890,2023-04-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,277,6925,2023-04-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,125,13750,2023-04-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,63,16065,2023-04-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,172,12900,2023-05-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,30,19350,2023-05-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,91,17290,2023-05-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,199,4975,2023-05-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,81,8910,2023-05-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,52,13260,2023-05-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,220,16500,2023-05-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,36,23220,2023-05-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,121,22990,2023-05-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,265,6625,2023-05-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,99,10890,2023-05-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,63,16065,2023-05-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,179,13425,2023-06-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,29,18705,2023-06-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,85,16150,2023-06-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,180,4500,2023-06-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,90,9900,2023-06-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,51,13005,2023-06-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,178,13350,2023-06-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,40,25800,2023-06-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,111,21090,2023-06-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,249,6225,2023-06-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,92,10120,2023-06-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,63,16065,2023-06-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,156,11700,2023-07-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,27,17415,2023-07-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,101,19190,2023-07-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,237,5925,2023-07-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,87,9570,2023-07-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,52,13260,2023-07-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,199,14925,2023-07-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,39,25155,2023-07-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,118,22420,2023-07-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,221,5525,2023-07-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,116,12760,2023-07-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,67,17085,2023-07-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,169,12675,2023-08-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,28,18060,2023-08-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,104,19760,2023-08-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,233,5825,2023-08-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,90,9900,2023-08-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,52,13260,2023-08-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,249,18675,2023-08-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,39,25155,2023-08-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,111,21090,2023-08-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,317,7925,2023-08-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,134,14740,2023-08-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,71,18105,2023-08-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,194,14550,2023-09-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,39,25155,2023-09-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,100,19000,2023-09-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,230,5750,2023-09-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,103,11330,2023-09-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,66,16830,2023-09-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,242,18150,2023-09-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,43,27735,2023-09-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,147,27930,2023-09-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,290,7250,2023-09-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,143,15730,2023-09-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,74,18870,2023-09-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,210,15750,2023-10-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,37,23865,2023-10-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,115,21850,2023-10-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,216,5400,2023-10-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,113,12430,2023-10-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,64,16320,2023-10-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,288,21600,2023-10-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,51,32895,2023-10-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,149,28310,2023-10-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,315,7875,2023-10-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,134,14740,2023-10-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,90,22950,2023-10-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,210,15750,2023-11-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,33,21285,2023-11-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,120,22800,2023-11-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,241,6025,2023-11-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,115,12650,2023-11-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,63,16065,2023-11-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,296,22200,2023-11-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,51,32895,2023-11-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,164,31160,2023-11-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,321,8025,2023-11-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,140,15400,2023-11-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,88,22440,2023-11-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,227,17025,2023-12-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,40,25800,2023-12-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,115,21850,2023-12-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,255,6375,2023-12-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,117,12870,2023-12-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,70,17850,2023-12-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,284,21300,2023-12-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,51,32895,2023-12-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,182,34580,2023-12-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,362,9050,2023-12-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,131,14410,2023-12-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,101,25755,2023-12-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,228,17100,2024-01-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,40,25800,2024-01-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,119,22610,2024-01-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,240,6000,2024-01-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,105,11550,2024-01-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,63,16065,2024-01-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,269,20175,2024-01-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,45,29025,2024-01-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,178,33820,2024-01-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,372,9300,2024-01-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,151,16610,2024-01-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,89,22695,2024-01-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,202,15150,2024-02-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,36,23220,2024-02-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,118,22420,2024-02-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,234,5850,2024-02-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,107,11770,2024-02-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,64,16320,2024-02-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,274,20550,2024-02-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,51,32895,2024-02-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,159,30210,2024-02-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,352,8800,2024-02-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,138,15180,2024-02-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,80,20400,2024-02-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,205,15375,2024-03-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,39,25155,2024-03-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,127,24130,2024-03-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,251,6275,2024-03-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,92,10120,2024-03-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,58,14790,2024-03-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,239,17925,2024-03-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,48,30960,2024-03-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,149,28310,2024-03-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,293,7325,2024-03-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,148,16280,2024-03-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,87,22185,2024-03-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,186,13950,2024-04-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,36,23220,2024-04-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,92,17480,2024-04-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,234,5850,2024-04-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,97,10670,2024-04-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,68,17340,2024-04-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,280,21000,2024-04-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,48,30960,2024-04-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,141,26790,2024-04-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,292,7300,2024-04-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,131,14410,2024-04-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,77,19635,2024-04-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,177,13275,2024-05-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,36,23220,2024-05-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,101,19190,2024-05-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,191,4775,2024-05-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,96,10560,2024-05-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,54,13770,2024-05-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,251,18825,2024-05-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,47,30315,2024-05-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,126,23940,2024-05-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,251,6275,2024-05-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,114,12540,2024-05-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,80,20400,2024-05-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,210,15750,2024-06-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,37,23865,2024-06-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,101,19190,2024-06-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,218,5450,2024-06-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,96,10560,2024-06-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,53,13515,2024-06-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,247,18525,2024-06-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,43,27735,2024-06-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,151,28690,2024-06-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,281,7025,2024-06-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,141,15510,2024-06-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,80,20400,2024-06-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,194,14550,2024-07-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,30,19350,2024-07-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,110,20900,2024-07-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,228,5700,2024-07-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,106,11660,2024-07-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,60,15300,2024-07-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,296,22200,2024-07-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,45,29025,2024-07-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,127,24130,2024-07-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,313,7825,2024-07-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,115,12650,2024-07-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,78,19890,2024-07-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,194,14550,2024-08-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,39,25155,2024-08-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,108,20520,2024-08-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,253,6325,2024-08-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,90,9900,2024-08-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,66,16830,2024-08-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,250,18750,2024-08-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,49,31605,2024-08-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,164,31160,2024-08-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,310,7750,2024-08-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,135,14850,2024-08-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,90,22950,2024-08-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,221,16575,2024-09-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,39,25155,2024-09-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,134,25460,2024-09-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,266,6650,2024-09-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,109,11990,2024-09-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,68,17340,2024-09-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,251,18825,2024-09-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,43,27735,2024-09-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,154,29260,2024-09-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,354,8850,2024-09-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,137,15070,2024-09-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,85,21675,2024-09-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,236,17700,2024-10-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,43,27735,2024-10-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,136,25840,2024-10-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,264,6600,2024-10-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,120,13200,2024-10-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,70,17850,2024-10-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,312,23400,2024-10-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,59,38055,2024-10-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,201,38190,2024-10-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,325,8125,2024-10-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,149,16390,2024-10-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,85,21675,2024-10-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,227,17025,2024-11-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,46,29670,2024-11-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,158,30020,2024-11-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,303,7575,2024-11-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,117,12870,2024-11-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,67,17085,2024-11-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,286,21450,2024-11-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,61,39345,2024-11-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,192,36480,2024-11-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,374,9350,2024-11-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,173,19030,2024-11-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,102,26010,2024-11-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,263,19725,2024-12-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,43,27735,2024-12-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,150,28500,2024-12-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,267,6675,2024-12-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,126,13860,2024-12-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,82,20910,2024-12-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,322,24150,2024-12-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,60,38700,2024-12-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,187,35530,2024-12-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,381,9525,2024-12-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,157,17270,2024-12-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,94,23970,2024-12-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,243,18225,2025-01-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,50,32250,2025-01-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,135,25650,2025-01-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,282,7050,2025-01-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,130,14300,2025-01-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,63,16065,2025-01-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,305,22875,2025-01-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,56,36120,2025-01-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,184,34960,2025-01-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,370,9250,2025-01-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,160,17600,2025-01-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,95,24225,2025-01-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,229,17175,2025-02-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,42,27090,2025-02-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,123,23370,2025-02-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,307,7675,2025-02-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,104,11440,2025-02-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,76,19380,2025-02-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,330,24750,2025-02-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,56,36120,2025-02-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,184,34960,2025-02-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,338,8450,2025-02-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,166,18260,2025-02-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,96,24480,2025-02-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,233,17475,2025-03-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,43,27735,2025-03-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,133,25270,2025-03-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,290,7250,2025-03-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,116,12760,2025-03-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,75,19125,2025-03-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,282,21150,2025-03-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,57,36765,2025-03-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,151,28690,2025-03-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,341,8525,2025-03-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,122,13420,2025-03-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,91,23205,2025-03-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,239,17925,2025-04-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,34,21930,2025-04-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,115,21850,2025-04-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,247,6175,2025-04-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,102,11220,2025-04-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,72,18360,2025-04-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,263,19725,2025-04-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,59,38055,2025-04-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,176,33440,2025-04-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,332,8300,2025-04-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,159,17490,2025-04-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,89,22695,2025-04-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,204,15300,2025-05-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,38,24510,2025-05-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,127,24130,2025-05-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,248,6200,2025-05-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,104,11440,2025-05-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,63,16065,2025-05-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,264,19800,2025-05-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,52,33540,2025-05-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,159,30210,2025-05-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,308,7700,2025-05-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,136,14960,2025-05-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,84,21420,2025-05-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,190,14250,2025-06-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,38,24510,2025-06-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,113,21470,2025-06-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,257,6425,2025-06-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,100,11000,2025-06-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,65,16575,2025-06-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,278,20850,2025-06-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,50,32250,2025-06-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,161,30590,2025-06-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,354,8850,2025-06-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,146,16060,2025-06-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,83,21165,2025-06-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,205,15375,2025-07-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,44,28380,2025-07-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,120,22800,2025-07-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,249,6225,2025-07-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,99,10890,2025-07-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,65,16575,2025-07-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,253,18975,2025-07-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,50,32250,2025-07-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,167,31730,2025-07-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,332,8300,2025-07-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,164,18040,2025-07-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,92,23460,2025-07-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,252,18900,2025-08-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,38,24510,2025-08-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,119,22610,2025-08-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,251,6275,2025-08-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,118,12980,2025-08-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,63,16065,2025-08-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,309,23175,2025-08-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,53,34185,2025-08-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,182,34580,2025-08-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,344,8600,2025-08-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,148,16280,2025-08-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,98,24990,2025-08-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,218,16350,2025-09-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,44,28380,2025-09-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,138,26220,2025-09-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,281,7025,2025-09-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,120,13200,2025-09-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,79,20145,2025-09-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,344,25800,2025-09-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,62,39990,2025-09-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,195,37050,2025-09-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,369,9225,2025-09-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,169,18590,2025-09-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,99,25245,2025-09-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,288,21600,2025-10-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,48,30960,2025-10-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,148,28120,2025-10-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,286,7150,2025-10-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,133,14630,2025-10-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,80,20400,2025-10-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,339,25425,2025-10-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,55,35475,2025-10-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,194,36860,2025-10-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,440,11000,2025-10-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,171,18810,2025-10-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,105,26775,2025-10-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,273,20475,2025-11-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,50,32250,2025-11-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,151,28690,2025-11-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,321,8025,2025-11-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,118,12980,2025-11-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,78,19890,2025-11-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,329,24675,2025-11-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,66,42570,2025-11-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,197,37430,2025-11-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,429,10725,2025-11-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,154,16940,2025-11-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,99,25245,2025-11-01
+Mysuru Central,Mysuru,Karnataka,Notebook,Stationery,75,268,20100,2025-12-01
+Mysuru Central,Mysuru,Karnataka,Earphones,Electronics,645,49,31605,2025-12-01
+Mysuru Central,Mysuru,Karnataka,Coffee,Groceries,190,166,31540,2025-12-01
+Mysuru Central,Mysuru,Karnataka,Pens,Stationery,25,336,8400,2025-12-01
+Mysuru Central,Mysuru,Karnataka,Tea,Groceries,110,129,14190,2025-12-01
+Mysuru Central,Mysuru,Karnataka,USB cable,Electronics,255,77,19635,2025-12-01
+Bengaluru Central,Bengaluru,Karnataka,Notebook,Stationery,75,328,24600,2025-12-01
+Bengaluru Central,Bengaluru,Karnataka,Earphones,Electronics,645,69,44505,2025-12-01
+Bengaluru Central,Bengaluru,Karnataka,Coffee,Groceries,190,211,40090,2025-12-01
+Bengaluru Central,Bengaluru,Karnataka,Pens,Stationery,25,422,10550,2025-12-01
+Bengaluru Central,Bengaluru,Karnataka,Tea,Groceries,110,191,21010,2025-12-01
+Bengaluru Central,Bengaluru,Karnataka,USB cable,Electronics,255,111,28305,2025-12-01

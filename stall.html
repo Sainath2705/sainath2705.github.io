@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Stall 42 demo | Sainath</title>
+<meta name="description" content="Place a sample food order, switch to the kitchen queue and follow a ticket through pickup."><link rel="icon" href="mark.svg"><link rel="stylesheet" href="main.css">
+<script src="theme.js" defer></script><script defer src="stall.js"></script></head>
+<body id="top"><a class="skip" href="#main">Skip to content</a><div class="wrap">
+<header><a class="brand" href="./"><img src="mark.svg" width="32" height="32" alt="">Sainath</a><nav><a href="./#work">Projects</a><a href="./#about">About</a></nav>
+<div class="tools"><a href="https://github.com/Sainath2705">GitHub ↗</a><button class="theme" aria-label="Toggle light theme">☼</button></div></header>
+<main id="main"><div class="demo"><div class="label">Project 03 / 03 · Interactive demo</div><div class="line"><h1>Stall 42</h1><a href="https://github.com/Sainath2705/Food-stall" class="btn">Source code ↗</a></div><p>Build a cart and track your ticket from the counter to the kitchen. Payment is simulated. Refreshing clears all tickets.</p><div class="filters tabs"><button id="customer" aria-pressed="true">Customer</button><button id="staff" aria-pressed="false">Kitchen (0)</button><button id="reset">Reset demo ↻</button></div>
+<div id="customerPane"><div class="panels"><section><h2>Menu</h2><div id="menu"></div></section><section><h2>Your cart</h2><div id="bill" aria-live="polite"></div><button class="btn primary" id="order" disabled>Place demo order →</button></section></div>
+<section class="panel" id="tickets" hidden aria-live="polite"></section></div>
+<section class="panel" id="staffPane" hidden><h2>Kitchen queue</h2><div id="queue" aria-live="polite"></div></section>
+<details><summary>How is the full application different?</summary><p>The original Express application generates UPI QR codes and saves orders in PostgreSQL. This demo uses sample menu items, simulates a successful payment and keeps tickets in this tab. No real orders or payments are submitted.</p></details><div class="line bottom"><a href="./#work">← All projects</a><a href="canteen.html">CanteenIQ →</a></div></div></main>
+<footer><a href="https://github.com/Sainath2705">© 2026 Sainath</a><a href="#top">Back to top ↑</a></footer></div></body></html>
