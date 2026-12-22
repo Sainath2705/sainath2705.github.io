@@ -1,24 +1,1678 @@
 <!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Machine learning and web projects | Sainath</title>
-<meta name="description" content="Sainath’s portfolio of interactive forecasting and ordering projects."><link rel="icon" href="mark.svg"><link rel="stylesheet" href="main.css">
-<script src="theme.js" defer></script><script defer src="surface.js"></script></head>
-<body id="top"><a class="skip" href="#main">Skip to content</a><div class="wrap">
-<header><a class="brand" href="./"><img src="mark.svg" width="32" height="32" alt="">Sainath</a><nav><a href="./#work">Projects</a><a href="./#about">About</a></nav>
-<div class="tools"><a href="https://github.com/Sainath2705">GitHub ↗</a><button class="theme" aria-label="Toggle light theme">☼</button></div></header>
-<main id="main"><div class="hero"><div><div class="label">AI &amp; ML engineering student</div>
-<h1>Hi, I’m<br><em>Sainath.</em></h1><p>I build tools that help people decide what to cook, what to stock and which order to serve next.</p>
-<div class="actions"><a class="btn primary" href="#work">View projects ↓</a><a class="btn" href="#about">About me</a></div></div>
-<figure><svg id="surface" viewBox="0 0 610 440" role="img" aria-label="Mathematical illustration of a response surface"></svg><figcaption><small id="plotTitle">Fig. 01 / Response surface</small><button id="redraw">Change plot ↻</button></figcaption></figure></div>
-<section id="work" class="block"><div class="line"><h2>Selected <em>work</em></h2><small>03 interactive demos</small></div><div class="grid"><article><a class="cover canteen" href="canteen.html" aria-label="Try CanteenIQ">
- <div class="mini"><b>Portion plan</b><small>28 Oct</small><div class="dish">Snacks<b>106</b><div class="track"><i style="width:88.33333333333334%"></i></div></div><div class="dish">Rice<b>84</b><div class="track"><i style="width:70.0%"></i></div></div><div class="dish">Dosa<b>50</b><div class="track"><i style="width:41.66666666666667%"></i></div></div></div></a><h3><a href="canteen.html">CanteenIQ</a></h3><p>Plan portions for a campus kitchen. See how weather, events and supply levels change the plan.</p><div class="tech">Python · scikit-learn · Flask</div><div class="row"><a href="canteen.html">Try demo ↗</a><a href="https://github.com/Sainath2705/college_canteen_waste_management">Source code</a></div></article><article><a class="cover retail" href="retail.html" aria-label="Try Retail Intelligence">
- <div class="mini"><b>Revenue forecast</b><small>Jan 26</small><strong>₹2,90,377</strong><svg viewBox="0 0 350 100" aria-hidden="true"><path d="M0 12h348M0 50h348M0 88h348" stroke="#5e5578" stroke-dasharray="4"/><path d="M2 49 30 56 58 68 86 73 114 86 142 88 170 78 198 66 226 38 254 27 282 24 310 7" fill="none" stroke="#d5bbff" stroke-width="5"/><path d="M310 7L338 12" stroke="#c5fa74" stroke-width="4" stroke-dasharray="5"/><circle cx="338" cy="12" r="7" fill="#c5fa74"/></svg></div></a><h3><a href="retail.html">Retail Intelligence</a></h3><p>Compare stores and products, inspect monthly sales and review two forecasting models.</p><div class="tech">pandas · SQLAlchemy · Chart.js</div><div class="row"><a href="retail.html">Try demo ↗</a><a href="https://github.com/Sainath2705/Retail_store_data_analysis">Source code</a></div></article><article><a class="cover stall" href="stall.html" aria-label="Try Stall 42">
- <div class="mini"><b>STALL 42</b><small>Pickup</small><div class="order"><span>Ready</span>#42</div><div class="code"></div></div></a><h3><a href="stall.html">Stall 42</a></h3><p>Place a sample food order, switch to the kitchen queue and follow a ticket through pickup.</p><div class="tech">Node.js · Express · PostgreSQL</div><div class="row"><a href="stall.html">Try demo ↗</a><a href="https://github.com/Sainath2705/Food-stall">Source code</a></div></article></div></section>
-<section class="block about" id="about"><h2>About <em>me</em></h2><div>
-<p>I study artificial intelligence and machine learning. My favourite part of a project is turning a model’s output into a decision someone can act on.</p>
-<p>For CanteenIQ, a headcount is only the beginning. The kitchen needs to know how many plates of rice to prepare and how much might be left over.</p>
-<div class="line"><b>Data &amp; modelling</b>Python, NumPy, pandas, scikit-learn</div>
-<div class="line"><b>Web development</b>Flask, JavaScript, Node.js, Express</div>
-<div class="line"><b>Databases</b>SQL, PostgreSQL, SQLAlchemy</div>
-<div class="actions"><a class="btn primary" href="https://github.com/Sainath2705?tab=repositories">All repositories ↗</a></div></div></section></main>
-<footer><a href="https://github.com/Sainath2705">© 2026 Sainath</a><a href="#top">Back to top ↑</a></footer></div></body></html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sainath · AI &amp; software projects</title>
+    <meta
+      name="description"
+      content="Sainath’s AI and machine learning portfolio. Model hospital workloads, compare a resume with job descriptions and track a monthly budget."
+    />
+    <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NiA1NiI+PHJlY3Qgd2lkdGg9IjU2IiBoZWlnaHQ9IjU2IiByeD0iMTUiIGZpbGw9IiMxMTJkMjciLz48cGF0aCBkPSJNMzggMTZIMjNhNiA2IDAgMTAwIDEyaDEwYTYgNiAwIDExMCAxMkgxNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzZmYzZiIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvc3ZnPgo=" />
+    <style>* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background: #f7f9f6;
+  color: #122e29;
+  font:
+    1rem/1.55 "Inter",
+    "Segoe UI",
+    Arial,
+    sans-serif;
+  --dark: #102e28;
+  --green: #12614d;
+  --acid: #c3fa71;
+  --sub: #506660;
+  --stroke: #d5e1dc;
+}
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+#lab > .wrap {
+  max-width: 1320px;
+  padding: 0 5.4%;
+  margin: auto;
+}
+.wrap > * {
+  min-width: 0;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+a,
+button {
+  color: inherit;
+  text-decoration: none;
+}
+a,
+button,
+select,
+input[type="range"] {
+  cursor: pointer;
+}
+a:hover {
+  color: #126e54;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+button,
+.btn {
+  border: 1px solid #c9d9d3;
+  padding: 10px 16px;
+  background: transparent;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1.5;
+  transition: background 0.18s;
+}
+button:hover,
+.btn:hover {
+  background: #e3efe5;
+}
+.btn {
+  border-color: var(--dark);
+  background: var(--dark);
+  color: white;
+}
+.btn:hover {
+  background: var(--green);
+  color: white;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+a:focus-visible,
+button:focus-visible,
+select:focus,
+input:focus,
+textarea:focus {
+  outline: 3px solid #37ae85;
+  outline-offset: 3px;
+}
+header,
+footer,
+.row,
+.actions,
+.section-title,
+.git,
+.kicker,
+.brand,
+nav,
+.chips,
+.savedrow,
+.legend,
+.subtop {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+header,
+footer,
+.row,
+.section-title,
+.savedrow {
+  justify-content: space-between;
+}
+header {
+  height: 88px;
+  border-bottom: 1px solid var(--stroke);
+}
+.brand {
+  font-size: 1.35rem;
+  font-weight: 750;
+  letter-spacing: -0.04em;
+  gap: 10px;
+}
+nav {
+  gap: 38px;
+  font-size: 0.97rem;
+  font-weight: 550;
+}
+.git {
+  border: 1px solid #c2d1cb;
+  padding: 8px 16px;
+  border-radius: 30px;
+  gap: 8px;
+  font-size: 0.94rem;
+}
+.git:hover {
+  background: white;
+}
+.git svg {
+  width: 19px;
+  height: 19px;
+}
+.hero {
+  display: grid;
+  grid-template-columns: 1.02fr 1fr;
+  gap: 6%;
+  align-items: center;
+  padding: 65px 0 70px;
+}
+.kicker {
+  font-size: 0.92rem;
+  font-weight: 550;
+  gap: 9px;
+  color: #316253;
+}
+.kicker i {
+  width: 9px;
+  height: 9px;
+  background: #278161;
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px #d9f2db;
+}
+h1 {
+  font-size: clamp(4.2rem, 7.45vw, 7rem);
+  letter-spacing: -0.076em;
+  line-height: 0.97;
+  font-weight: 600;
+  margin: 20px 0 22px;
+}
+em {
+  font-family: Georgia, serif;
+  color: var(--green);
+  font-weight: 400;
+  font-size: 1.11em;
+  letter-spacing: -0.064em;
+}
+.intro p,
+.lead,
+#about p {
+  font-size: 1.13rem;
+  max-width: 530px;
+  color: var(--sub);
+  line-height: 1.6;
+}
+.actions {
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.intro .actions {
+  margin-top: 29px;
+  gap: 28px;
+}
+.intro .btn {
+  padding: 14px 21px;
+  font-size: 1rem;
+}
+.textlink,
+u,
+.subtop a {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  font-weight: 600;
+  text-decoration-thickness: 1px;
+}
+.art {
+  border-radius: 28px;
+  min-width: 0;
+  background: #10392f;
+  color: #ddfee1;
+  overflow: hidden;
+  padding: 28px;
+  position: relative;
+  background-image:
+    linear-gradient(95deg, #10392f33, #01382e66),
+    linear-gradient(#ade3d00c 1px, transparent 1px),
+    linear-gradient(90deg, #ade3d00c 1px, transparent 1px);
+  background-size:
+    auto,
+    27px 27px,
+    27px 27px;
+}
+.art > .row {
+  font-family: ui-monospace, monospace;
+  font-size: 0.78rem;
+  color: #d1f5e0;
+  letter-spacing: 0.09em;
+}
+.live {
+  color: var(--acid);
+  font-size: 0.75rem;
+  border: 1px solid #649277;
+  padding: 5px 10px;
+  border-radius: 7px;
+}
+.mesh {
+  display: block;
+  width: 110%;
+  margin: 12px -5% 0;
+}
+.artcaption b {
+  font-size: 1.4rem;
+  display: block;
+  letter-spacing: -0.04em;
+}
+.artcaption span {
+  color: #b4d4c5;
+  font-size: 0.89rem;
+}
+.switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 18px;
+}
+.switch button {
+  background: #ffffff0a;
+  border-color: #ffffff30;
+  border-radius: 50px;
+  padding: 7px 15px;
+  color: #d7f5e9;
+  font-size: 0.89rem;
+  font-weight: 500;
+}
+.switch button[aria-pressed="true"],
+.switch button:hover {
+  background: var(--acid);
+  color: #11362c;
+}
+#work {
+  padding: 34px 0 55px;
+  border-top: 1px solid var(--stroke);
+}
+.section-title {
+  gap: 20px;
+  margin-bottom: 22px;
+}
+.section-title > span,
+.project .row span,
+.subtop,
+small,
+footer {
+  color: var(--sub);
+  font-size: 0.91rem;
+}
+h2 {
+  font-size: clamp(1.7rem, 3vw, 2.5rem);
+  font-weight: 600;
+  letter-spacing: -0.055em;
+  line-height: 1.2;
+}
+.projects {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.project,
+.panel,
+details {
+  background: white;
+  border-radius: 20px;
+  padding: 28px;
+  border: 1px solid var(--stroke);
+  min-width: 0;
+}
+.project {
+  display: flex;
+  flex-direction: column;
+  transition:
+    transform 0.22s,
+    box-shadow 0.22s;
+}
+.project:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 28px #245a4112;
+}
+.p0 {
+  background: #e1f2e8;
+  border-color: #d3ebdd;
+}
+.p1 {
+  background: #edeafc;
+  border-color: #e2dffa;
+}
+.p2 {
+  background: #fbefd9;
+  border-color: #f5e5c7;
+}
+.symbol {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  background: #173e33;
+  color: #c3ff93;
+}
+.p1 .symbol {
+  color: #e3dafd;
+  background: #49347d;
+}
+.p2 .symbol {
+  background: #633b1c;
+  color: #ffe8b5;
+}
+.project .row span {
+  text-align: right;
+  font-size: 0.86rem;
+}
+.project h3 {
+  margin: 30px 0 12px;
+}
+.project p {
+  flex: 1;
+  color: #435853;
+  margin-bottom: 28px;
+}
+.project u {
+  font-size: 0.93rem;
+}
+h3 {
+  font-size: 1.38rem;
+  line-height: 1.25;
+  letter-spacing: -0.04em;
+  font-weight: 650;
+}
+#about {
+  border-top: 1px solid var(--stroke);
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 10%;
+  padding: 50px 0;
+}
+#about p {
+  margin: 16px 0 20px;
+}
+.chips {
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.chip {
+  font-size: 0.88rem;
+  padding: 6px 11px;
+  font-weight: 500;
+  border-radius: 30px;
+  background: #e0f2e7;
+  color: #185542;
+}
+.amber .chip {
+  background: #fff1d9;
+  color: #7c460c;
+}
+.repo {
+  display: block;
+  padding: 18px 0;
+  font-weight: 600;
+  border-bottom: 1px solid var(--stroke);
+}
+small {
+  display: block;
+  font-weight: 400;
+  line-height: 1.5;
+}
+footer {
+  padding: 26px 0;
+  border-top: 1px solid var(--stroke);
+  flex-wrap: wrap;
+}
+.brand {
+  color: var(--dark);
+}
+.subtop {
+  margin-top: 34px;
+}
+.appTitle {
+  font-size: clamp(2.5rem, 5.2vw, 4.7rem);
+  margin: 24px 0 14px;
+  letter-spacing: -0.062em;
+  line-height: 1.07;
+}
+.lead {
+  max-width: 780px;
+  margin-bottom: 28px;
+}
+.grid,
+.matchgrid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.65fr;
+  gap: 22px;
+  margin-bottom: 22px;
+}
+.matchgrid {
+  grid-template-columns: 1fr 1fr;
+}
+.panel {
+  border-radius: 18px;
+}
+.panel p,
+details p {
+  margin-top: 14px;
+  color: var(--sub);
+}
+form {
+  display: grid;
+  align-content: start;
+  gap: 16px;
+}
+label {
+  display: grid;
+  font-size: 0.92rem;
+  font-weight: 600;
+  gap: 6px;
+  flex: 1;
+  min-width: 0;
+}
+input,
+select,
+textarea {
+  width: 100%;
+  min-width: 0;
+  font-size: 1rem;
+  background: #fbfcfb;
+  padding: 10px 12px;
+  border: 1px solid #c6d5cf;
+  border-radius: 9px;
+  color: var(--dark);
+  font-weight: 400;
+  accent-color: #136449;
+}
+input[type="range"] {
+  padding: 0;
+}
+select {
+  appearance: none;
+  padding-right: 34px;
+  background: #fbfcfb
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='12' viewBox='0 0 14 12'%3E%3Cpath d='m2 4 5 5 5-5' stroke='%23385449' fill='none' stroke-width='1.6'/%3E%3C/svg%3E")
+    right 11px center no-repeat;
+}
+textarea {
+  resize: vertical;
+}
+.matchgrid label,
+.role {
+  margin-top: 16px;
+}
+.role + .role {
+  border-top: 1px solid var(--stroke);
+  padding-top: 18px;
+}
+.role .discard {
+  padding: 9px;
+}
+#res {
+  margin: 32px 0;
+}
+.result {
+  margin-top: 14px;
+}
+.result .chips {
+  margin: 8px 0 16px;
+}
+#saved .panel {
+  margin-top: 20px;
+}
+.savedrow {
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.savedrow > div:first-child {
+  overflow-wrap: anywhere;
+}
+.savedrow + .savedrow {
+  border-top: 1px solid var(--stroke);
+}
+.savedrow {
+  padding: 14px 0;
+}
+.savedrow button {
+  padding: 6px 11px;
+}
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 20px 0;
+}
+.stats > div {
+  border-radius: 13px;
+  background: #eaf4ee;
+  padding: 17px;
+}
+.stats strong {
+  font-size: clamp(1.25rem, 2vw, 1.95rem);
+  letter-spacing: -0.04em;
+  overflow-wrap: anywhere;
+}
+.stats div:last-child {
+  background: #f8efda;
+}
+.barplot {
+  height: 225px;
+  display: flex;
+  gap: 12px;
+  align-items: end;
+  margin: 15px 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent 0 44px,
+    #eff4f2 44px 45px
+  );
+}
+.barcol {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: end;
+  align-items: center;
+  font-size: 0.9rem;
+}
+.bar {
+  position: relative;
+  width: 80%;
+  max-width: 62px;
+  background: #f2a459;
+  border-radius: 6px 6px 0 0;
+  overflow: hidden;
+  margin: 4px 0;
+}
+.bar span {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: #147258;
+}
+.legend {
+  color: var(--sub);
+  justify-content: center;
+  font-size: 0.9rem;
+}
+.legend span:before {
+  display: inline-block;
+  content: "";
+  width: 10px;
+  height: 10px;
+  margin-right: 6px;
+  border-radius: 3px;
+  background: #147258;
+}
+.legend span + span:before {
+  background: #f2a459;
+}
+.insight,
+.warning {
+  background: #f4f7ef;
+  border-radius: 10px;
+  margin: 18px 0;
+  padding: 14px;
+}
+details {
+  margin: 22px 0 38px;
+}
+summary {
+  cursor: pointer;
+  font-size: 1.02rem;
+  font-weight: 600;
+}
+.tools input,
+#filter {
+  width: auto;
+}
+.tools {
+  flex-wrap: wrap;
+}
+#budgetform {
+  align-items: end;
+  gap: 10px;
+}
+.meter {
+  background: #edf2ef;
+  border-radius: 9px;
+  height: 9px;
+  overflow: hidden;
+  margin: 18px 0;
+}
+.meter span {
+  height: 100%;
+  background: #22825d;
+  display: block;
+}
+.meter.over span {
+  background: #c9583a;
+}
+.cat {
+  font-size: 0.92rem;
+  gap: 12px;
+}
+.cat > span {
+  width: 93px;
+}
+.cat > .meter {
+  flex: 1;
+  margin: 12px 0;
+}
+.cat b {
+  min-width: 78px;
+  text-align: right;
+}
+#groups {
+  margin-top: 15px;
+}
+#lines {
+  margin-top: 16px;
+}
+#view {
+  padding-bottom: 28px;
+}
+.income {
+  color: #157859;
+}
+.expense {
+  color: #9d4025;
+}
+#msg {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #12392d;
+  color: white;
+  padding: 14px 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 25px #14362938;
+  max-width: 90%;
+  width: max-content;
+  z-index: 99;
+}
+#msg.error {
+  background: #8b3221;
+}
+dialog {
+  border: none;
+  border-radius: 18px;
+  color: var(--dark);
+  width: min(430px, 92%);
+  padding: 26px;
+}
+dialog::backdrop {
+  background: #172e2a70;
+  backdrop-filter: blur(4px);
+}
+@media (max-width: 980px) {
+  #lab > .wrap {
+    padding: 0 4%;
+  }
+  .hero {
+    gap: 4%;
+    padding: 48px 0;
+  }
+  .art {
+    padding: 20px;
+  }
+  .projects {
+    gap: 12px;
+  }
+  .project,
+  .panel {
+    padding: 19px;
+  }
+  .project .row {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .project h3 {
+    margin-top: 16px;
+  }
+  .switch button {
+    padding: 7px 11px;
+  }
+  .grid {
+    grid-template-columns: 0.75fr 1.3fr;
+  }
+  .stats > div {
+    padding: 12px;
+  }
+  .barplot {
+    gap: 6px;
+  }
+  .stats {
+    gap: 8px;
+  }
+  .matchgrid {
+    gap: 14px;
+  }
+}
+@media (max-width: 760px) {
+  .hero,
+  .projects,
+  .grid,
+  .matchgrid,
+  #about {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  h1 {
+    font-size: clamp(4rem, 13vw, 6.3rem);
+  }
+  .hero {
+    gap: 34px;
+    padding: 37px 0;
+  }
+  .art {
+    max-width: 570px;
+    width: 100%;
+    justify-self: center;
+  }
+  .project .row {
+    flex-direction: row;
+    align-items: center;
+  }
+  .project h3 {
+    margin: 22px 0 9px;
+  }
+  .project p {
+    margin-bottom: 17px;
+  }
+  header {
+    height: 76px;
+  }
+  nav {
+    gap: 15px;
+    font-size: 0.91rem;
+  }
+  .brand {
+    font-size: 1.2rem;
+    gap: 7px;
+  }
+  .brand img {
+    width: 32px;
+    height: 32px;
+  }
+  .git {
+    padding: 6px 9px;
+  }
+  .git svg {
+    display: none;
+  }
+  #about {
+    padding: 30px 0;
+  }
+  #work {
+    padding: 30px 0;
+  }
+  .intro p,
+  .lead,
+  #about p {
+    font-size: 1.03rem;
+  }
+  .savedrow {
+    flex-wrap: wrap;
+  }
+  .stats small {
+    font-size: 0.82rem;
+  }
+  footer span {
+    display: none;
+  }
+  .row {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .cat {
+    flex-wrap: nowrap;
+  }
+  button,
+  .btn {
+    padding: 9px 12px;
+  }
+  .section-title {
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+  .role .row {
+    flex-wrap: nowrap;
+  }
+  .switch {
+    gap: 6px;
+  }
+  .appTitle {
+    font-size: 2.6rem;
+  }
+  .matchgrid label {
+    margin-top: 12px;
+  }
+  .stats > div {
+    padding: 10px;
+  }
+}
+@media (max-width: 420px) {
+  nav {
+    gap: 11px;
+    font-size: 0.86rem;
+  }
+  .git {
+    font-size: 0.82rem;
+  }
+  .section-title > span {
+    display: none;
+  }
+  .art {
+    padding: 16px;
+  }
+  .art > .row {
+    letter-spacing: 0.05em;
+  }
+  .switch button {
+    padding: 6px 10px;
+    font-size: 0.8rem;
+  }
+  .intro .actions {
+    gap: 16px;
+  }
+  .project,
+  .panel {
+    padding: 16px;
+  }
+  .barplot {
+    gap: 1px;
+  }
+  .barcol small {
+    font-size: 0.8rem;
+  }
+  .subtop {
+    font-size: 0.82rem;
+    gap: 9px;
+  }
+  .stats strong {
+    font-size: 1.1rem;
+  }
+  .actions {
+    gap: 8px;
+  }
+  .cat > span {
+    width: 85px;
+  }
+  #numbers .stats {
+    grid-template-columns: 1fr;
+  }
+  #numbers .stats div {
+    display: flex;
+    justify-content: space-between;
+  }
+  .appTitle {
+    font-size: 2.3rem;
+  }
+  .kicker {
+    font-size: 0.875rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    transition: none !important;
+  }
+}
+</style>
+  </head>
+  <body>
+    <main id="lab" data-mode="static"><p>Loading Sainath’s projects…</p></main>
+    <script>(async function () {
+  "use strict";
+  const $ = (s) => document.querySelector(s),
+    $$ = (s) => [...document.querySelectorAll(s)],
+    root = $("#lab");
+  if (!root || root.dataset.ready) return;
+  root.dataset.ready = "yes";
+  const mode = root.dataset.mode;
+  const day = () =>
+    new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Kolkata" });
+  const money = (p) =>
+    new Intl.NumberFormat("en-IN", {
+      style: "currency",
+      currency: "INR",
+      maximumFractionDigits: p % 100 === 0 ? 0 : 2,
+      minimumFractionDigits: p % 100 === 0 ? 0 : 2,
+    }).format(p / 100);
+  const esc = (s) =>
+    String(s ?? "").replace(
+      /[&<>"']/g,
+      (c) =>
+        ({
+          "&": "&amp;",
+          "<": "&lt;",
+          ">": "&gt;",
+          '"': "&quot;",
+          "'": "&#39;",
+        })[c],
+    );
+  const uid = () =>
+    crypto.randomUUID
+      ? crypto.randomUUID()
+      : Date.now().toString(36) + "-" + Math.random().toString(36).slice(2);
+  const marks = {
+    hospital: "M12 3v18M3 12h18M5 5h14v14H5Z",
+    matcher: "M5 3h11l3 3v15H5ZM9 8h4M9 12h6M9 16h3",
+    ledger: "M4 20V11M12 20V4M20 20V8",
+    git: "M9 22v-5c-4 1-4-2-6-2M15 22v-4a3 3 0 0 0-1-2c5-.6 7-2.5 7-6a5.4 5.4 0 0 0-1.5-4A5.2 5.2 0 0 0 19 2c-1 0-3 1-4 2a13 13 0 0 0-6 0C8 3 6 2 5 2c-.7 1-.8 2.5-.5 4A5.4 5.4 0 0 0 3 10c0 3.5 2 5.4 7 6a3 3 0 0 0-1 2",
+    menu: "M3 7h18M3 17h18",
+    close: "M5 5l14 14M19 5 5 19",
+    save: "M4 3h16v18l-8-5-8 5Z",
+  };
+  function icon(i) {
+    return `<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${marks[i]}"/></svg>`;
+  }
+  function notes(s, error = false) {
+    const msg = $("#msg");
+    msg.hidden = false;
+    msg.className = error ? "error" : "";
+    msg.textContent = s;
+    clearTimeout(notes.t);
+    notes.t = setTimeout(() => (msg.hidden = true), 4200);
+  }
+  async function api(path, entry) {
+    const r = await fetch(
+      path,
+      entry
+        ? {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(entry),
+          }
+        : { cache: "no-store" },
+    );
+    if (!r.ok)
+      throw Error(
+        (await r.json().catch(() => null))?.error ||
+          "Unable to reach the server.",
+      );
+    return r.json();
+  }
+  let models,
+    skills,
+    records = [],
+    loadError = "",
+    busy = false;
+  try {
+    [models, skills] = [{"General": {"history": [23, 25, 26, 27, 21, 20, 17, 18, 26, 31, 27, 20, 17, 18, 23, 23, 24, 25, 22, 21, 17, 21, 29, 28, 24, 24, 18, 20], "beds": 30, "staff": 7, "weights": [0.34718181, -0.11862696, 0.25473164, 3.77597129], "intercept": 17.91585416, "mae": 1.43, "baseline": 2.88}, "Surgery": {"history": [12, 17, 16, 11, 11, 8, 11, 12, 12, 14, 16, 11, 10, 9, 9, 13, 13, 13, 10, 8, 7, 12, 15, 15, 13, 13, 10, 8], "beds": 18, "staff": 4, "weights": [0.32084409, -0.10725997, -0.04837136, 1.97803555], "intercept": 9.34423948, "mae": 1.25, "baseline": 1.91}, "Observation": {"history": [14, 17, 20, 16, 17, 14, 14, 15, 19, 23, 17, 16, 15, 11, 14, 19, 18, 17, 17, 19, 16, 17, 20, 22, 20, 19, 16, 17], "beds": 21, "staff": 5, "weights": [0.26200266, -0.02243698, 0.17639172, 2.68780421], "intercept": 12.08781753, "mae": 1.54, "baseline": 2.39}}, ["AI", "ML", "Python", "Java", "JavaScript", "TypeScript", "C++", "C#", "SQL", "SQLite", "MySQL", "PostgreSQL", "Pandas", "NumPy", "Flask", "FastAPI", "Django", "Excel", "SAP", "SAP SD", "AWS", "Azure", "GCP", "Git", "GitHub", "Docker", "React", "HTML", "CSS", "REST", "Machine learning", "Deep learning", "NLP", "Data analysis", "Power BI", "Tableau", "TensorFlow", "PyTorch", "Scikit-learn", "Linux", "Node.js", "Salesforce", "Kubernetes", "Communication", "Testing", "Data structures", "Algorithms", "Problem solving", "Data visualization", "Statistics", "ETL", "Sales", "ERP", "SDLC", "Agile", "Customer support", "Jira", "Regression", "Classification", "OOP", "Teamwork", "Cloud", "Data science", "Spring Boot", "SQLAlchemy", "Spark", "Computer vision"]];
+  } catch {
+    root.innerHTML =
+      "<p>Model data is unavailable. Open this app from its web server and refresh.</p>";
+    return;
+  }
+  async function refresh() {
+    try {
+      records =
+        mode === "static"
+          ? JSON.parse(localStorage.getItem("sainathLab") || "[]")
+          : (await api("/api/records")).records;
+      loadError = "";
+    } catch {
+      loadError = "Saved data unavailable. Refresh to reconnect before saving.";
+    }
+  }
+  async function persist(row) {
+    if (busy) return false;
+    if (loadError) {
+      notes(loadError, true);
+      return false;
+    }
+    busy = true;
+    try {
+      if (mode === "static") {
+        const rows = records.filter((r) => r.id !== row.id);
+        if (!row.remove) rows.unshift(row);
+        localStorage.setItem("sainathLab", JSON.stringify(rows));
+      } else await api("/api/records", row);
+      await refresh();
+      if (loadError) throw Error(loadError);
+      return true;
+    } catch (e) {
+      notes(e.message, true);
+      return false;
+    } finally {
+      busy = false;
+    }
+  }
+  function download(name, body, type = "text/plain") {
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([body], { type }));
+    a.download = name;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1200);
+  }
+  const github = "https://github.com/Sainath2705";
+  const githubLink = `<a class="git" href="${github}" target="_blank" rel="noreferrer">${icon("git")} GitHub</a>`;
+  const head = `<header><a class="brand" href="#home"><img alt="" width="36" height="36" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NiA1NiI+PHJlY3Qgd2lkdGg9IjU2IiBoZWlnaHQ9IjU2IiByeD0iMTUiIGZpbGw9IiMxMTJkMjciLz48cGF0aCBkPSJNMzggMTZIMjNhNiA2IDAgMTAwIDEyaDEwYTYgNiAwIDExMCAxMkgxNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzZmYzZiIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvc3ZnPgo=">Sainath</a><nav><a href="#work">Projects</a><a href="#about">About</a>${githubLink}</nav></header>`;
+  const footer = `<footer><a class="brand" href="#home">Sainath</a><span>AI &amp; ML · Class of 2027</span>${githubLink}</footer>`;
+  const projects = [
+    [
+      "hospital",
+      "Hospital capacity planner",
+      "Forecast demand across three units and test how a change in beds or staffing affects the shortfall.",
+      "Ridge regression · SQL",
+    ],
+    [
+      "matcher",
+      "Resume & job matcher",
+      "Compare a resume with several roles. Check where your experience overlaps and what to review.",
+      "NLP · TF-IDF",
+    ],
+    [
+      "ledger",
+      "Personal finance tracker",
+      "Log income and expenses in rupees, set a monthly budget and explore spending by category.",
+      "Full stack · SQLite",
+    ],
+  ];
+  const chips = (arr) =>
+    arr.map((k) => `<span class="chip">${esc(k)}</span>`).join("");
+  function chartArt(ward) {
+    const m = models[ward],
+      max = Math.max(...m.history);
+    let lines = "";
+    const y = (v, i) => {
+      const t = v * 27,
+        j = Math.min(26, Math.floor(t)),
+        r = t - j;
+      return (
+        245 -
+        i * 2.6 -
+        ((m.history[j] * (1 - r) + m.history[j + 1] * r) / max) * 81 -
+        46 * Math.sin(v * 8 + i * 0.085) * Math.sin(v * Math.PI) -
+        11 * Math.sin(v * 13 - i * 0.15)
+      );
+    };
+    for (let i = 38; i >= 0; i--) {
+      let d = "";
+      for (let j = 0; j <= 140; j++) {
+        const v = j / 140;
+        d +=
+          (j ? "L" : "M") +
+          (15 + v * 448 + i * 1.65).toFixed(1) +
+          " " +
+          y(v, i).toFixed(1);
+      }
+      lines += `<path d="${d}" fill="none" stroke="hsl(${82 + i * 1.8} 80% ${76 - i * 0.62}%)" stroke-opacity="${0.9 - i * 0.013}" stroke-width="1.5"/>`;
+    }
+    return `<svg class="mesh" viewBox="0 0 544 278" aria-hidden="true">${lines}</svg>`;
+  }
+  function front() {
+    return `<section class="hero"><div class="intro"><div class="kicker"><i></i> Open to 2027 graduate roles</div><h1>Hi, I’m<br><em>Sainath.</em></h1><p>I’m an AI &amp; ML engineering student. I build software that helps people plan hospital capacity, compare jobs and understand their spending.</p><div class="actions"><a class="btn" href="#work">Explore projects</a><a class="textlink" href="#about">About me</a></div></div>
+ <div class="art"><div class="row"><span>HOSPITAL DEMAND</span><span class="live">SIMULATION</span></div><div id="mesh"></div><div class="switch" aria-label="Select hospital unit">${Object.keys(
+   models,
+ )
+   .map((s) => `<button data-unit="${s}">${s}</button>`)
+   .join("")}</div></div></section>
+ <section id="work"><div class="section-title"><h2>Selected projects</h2><span>Interactive demos</span></div>
+ <div class="projects">${projects.map(([slug, title, desc, tech], i) => `<a class="project p${i}" href="#${slug}"><div class="row"><div class="symbol">${icon(slug)}</div><span>${tech}</span></div><h3>${title}</h3><p>${desc}</p><u>Try the demo</u></a>`).join("")}</div></section>
+ <section id="about"><div><h2>About me</h2><p>I’m studying Artificial Intelligence and Machine Learning at BGS Institute of Technology in Karnataka. I’m interested in graduate software development, data analysis and machine learning roles.</p><div class="chips">${chips(["Python", "SQL", "JavaScript", "scikit-learn", "pandas", "Flask"])}</div></div><div><h3>More work on GitHub</h3><a class="repo" href="${github}/college_canteen_waste_management">CanteenIQ<small>Food demand forecasting and waste estimates</small></a><a class="repo" href="${github}/Retail_store_data_analysis">Retail Intelligence Dashboard<small>Sales trends and revenue forecasting</small></a></div></section>`;
+  }
+  function art(unit) {
+    $("#mesh").innerHTML =
+      chartArt(unit) +
+      `<div class="artcaption"><b>${unit} unit</b><span>28 simulated days · wireframe study</span></div>`;
+    $$("[data-unit]").forEach((b) =>
+      b.setAttribute("aria-pressed", b.dataset.unit === unit),
+    );
+  }
+  function title(i, sub) {
+    return `<div class="subtop"><a href="#work">All projects</a><span>/</span>${projects[i][3]}</div><h1 class="appTitle">${projects[i][1]}</h1><p class="lead">${sub}</p>`;
+  }
+  function estimate(m, beds, staff, load) {
+    const series = m.history.slice();
+    return Array.from({ length: 7 }, (_, i) => {
+      const x = [
+        series.at(-1),
+        series.slice(-7).reduce((s, v) => s + v, 0) / 7,
+        Math.cos((2 * Math.PI * i) / 7),
+        Math.sin((2 * Math.PI * i) / 7),
+      ];
+      const n = Math.max(
+        0,
+        m.weights.reduce((s, w, j) => s + w * x[j], m.intercept),
+      );
+      series.push(n);
+      const demand = Math.round((n * load) / 100),
+        served = Math.min(beds, 4 * staff, demand);
+      return { demand, served, gap: demand - served };
+    });
+  }
+  const stats = (list) =>
+    `<div class="stats">${list.map(([n, v]) => `<div><small>${n}</small><strong>${v}</strong></div>`).join("")}</div>`;
+  let lastWard = "General";
+  function hospital() {
+    $("#view").innerHTML =
+      title(
+        0,
+        "Simulate a week of demand and compare two capacity plans. All data is synthetic. This teaching tool has no clinical use.",
+      ) +
+      `<div class="grid">
+ <form id="conditions" class="panel"><h3>Scenario</h3><label>Hospital unit<select id="ward">${Object.keys(
+   models,
+ )
+   .map((w) => `<option>${w}</option>`)
+   .join(
+     "",
+   )}</select></label><label>Beds available<input type="number" min="0" max="300" id="beds" required></label><label>Staff per shift<input type="number" min="0" max="100" id="staff" required></label>
+ <label>Demand <output id="factor">100%</output><input type="range" min="50" max="180" step="5" value="100" id="load"></label>
+ <button class="btn" type="submit">Save scenario</button><button id="base" type="button">Reset values</button><small>For this simulation, each staff member can cover four beds. Capacity is limited by the smaller of those two values.</small></form>
+ <div id="prediction" class="panel"></div></div><div id="saved"></div>
+ <details><summary>How the model works</summary><p>Each unit has 392 simulated days. Ridge regression uses the previous day’s count, the previous seven-day mean and the weekday cycle. The last 56 days are held out to compare one-day forecasts with a simple baseline that repeats the previous day. For a simulated week, each forecast feeds into the next day. The demand slider scales this forecast. These results describe synthetic data only.</p></details>`;
+    let sequence = 0;
+    function values() {
+      return {
+        ward: $("#ward").value,
+        beds: +$("#beds").value,
+        staff: +$("#staff").value,
+        load: +$("#load").value,
+      };
+    }
+    async function draw() {
+      const ticket = ++sequence;
+      const { ward, beds, staff, load } = values(),
+        m = models[ward],
+        node = $("#prediction");
+      $("#factor").value = load + "%";
+      if (!$("#conditions").checkValidity()) {
+        node.textContent = "Choose whole numbers within the displayed range.";
+        return;
+      }
+      let days;
+      try {
+        days =
+          mode === "python"
+            ? await api("/api/forecast", { ward, beds, staff, load })
+            : estimate(m, beds, staff, load);
+      } catch (e) {
+        notes(e.message, true);
+        return;
+      }
+      if (sequence !== ticket) return;
+      const total = (k) => days.reduce((a, x) => a + x[k], 0);
+      const high = Math.max(...days.map((v) => v.demand)),
+        max = Math.max(1, high);
+      const peak = days.findIndex((a) => a.demand === high);
+      const labels = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
+      node.innerHTML = `<div class="row"><h3>Seven-day forecast</h3><small>${ward} unit</small></div>${stats(
+        [
+          ["Daily capacity", Math.min(beds, 4 * staff)],
+          ["Peak demand", high],
+          ["Unserved bed-days", total("gap")],
+        ],
+      )}
+  <div class="barplot">${days.map((v, i) => `<div class="barcol" title="${labels[i]} · ${v.served} covered, ${v.gap} short"><b>${v.demand}</b><div class="bar" style="height:${(v.demand / max) * 75}%"><span style="height:${v.demand ? (v.served / v.demand) * 100 : 0}%"></span></div><small>${labels[i]}</small></div>`).join("")}</div><div class="legend"><span>Covered</span><span>Shortfall</span></div>
+  <p class="insight">${total("gap") ? `${labels[peak]} has the highest demand. Covering that peak in this model takes ${Math.max(0, high - beds)} additional beds and ${Math.max(0, Math.ceil(high / 4) - staff)} additional staff per shift.` : "This scenario covers all forecast demand for the week."}</p>
+  <small>Mean absolute error · ${m.mae} beds for the model vs ${m.baseline} for the previous-day baseline.</small>`;
+    }
+    function reset() {
+      lastWard = $("#ward").value;
+      const m = models[lastWard];
+      $("#beds").value = m.beds;
+      $("#staff").value = m.staff;
+      $("#load").value = 100;
+      draw();
+    }
+    function list() {
+      const rows = records.filter((r) => r.data.kind === "scenario");
+      $("#saved").innerHTML =
+        `<div class="panel"><h3>Saved scenarios</h3>${rows.length ? rows.map(({ id, data: a }) => `<div class="savedrow"><span>${esc(a.ward)} · ${a.beds} beds · ${a.staff} staff · ${a.load}% demand<small>${a.date} · ${estimate(models[a.ward], a.beds, a.staff, a.load).reduce((n, x) => n + x.gap, 0)} unserved bed-days</small></span><div class="actions"><button data-open="${esc(id)}">Load</button><button data-del="${esc(id)}">Remove</button></div></div>`).join("") : "<p>No scenarios saved yet.</p>"}</div>`;
+      $$("[data-open]").forEach(
+        (b) =>
+          (b.onclick = () => {
+            const t = rows.find((x) => x.id === b.dataset.open).data;
+            for (const k of ["ward", "beds", "staff", "load"])
+              $("#" + k).value = t[k];
+            draw();
+            $("#conditions").scrollIntoView();
+          }),
+      );
+      removeButtons(list);
+    }
+    $("#ward").value = lastWard;
+    $("#ward").onchange = reset;
+    $("#base").onclick = reset;
+    $("#conditions").oninput = (e) => {
+      if (e.target.id !== "ward") draw();
+    };
+    $("#conditions").onsubmit = async (e) => {
+      e.preventDefault();
+      if (
+        await persist({
+          id: uid(),
+          data: { kind: "scenario", date: day(), ...values() },
+        })
+      ) {
+        list();
+        notes("Scenario saved");
+      }
+    };
+    reset();
+    list();
+  }
+  function removeButtons(done) {
+    $$("[data-del]").forEach(
+      (b) =>
+        (b.onclick = async () => {
+          if (
+            confirm("Remove this record?") &&
+            (await persist({ id: b.dataset.del, remove: true }))
+          ) {
+            done();
+            notes("Removed");
+          }
+        }),
+    );
+  }
+
+  const stop = new Set(
+    "a an and are as at be by can candidate for from have i in is it job of on or our role the this to we will with work you your years seeking".split(
+      " ",
+    ),
+  );
+  function match(a, b) {
+    function tokens(s) {
+      const out = new Map();
+      for (const w of s.toLowerCase().match(/[a-z0-9][a-z0-9+#]*/g) || [])
+        if (w.length > 1 && !stop.has(w)) out.set(w, (out.get(w) || 0) + 1);
+      return out;
+    }
+    const x = tokens(a),
+      y = tokens(b);
+    if (!x.size || !y.size)
+      throw Error("Please add meaningful words to both fields.");
+    const tfidf = (v, k) =>
+      v.has(k)
+        ? (1 + Math.log(v.get(k))) *
+          (1 + Math.log(3 / (1 + Number(x.has(k)) + Number(y.has(k)))))
+        : 0;
+    const norm = (v) =>
+      Math.sqrt([...v.keys()].reduce((s, k) => s + tfidf(v, k) ** 2, 0));
+    const xy = [...x.keys()].reduce((s, k) => s + tfidf(x, k) * tfidf(y, k), 0);
+    const has = (s, term) =>
+      new RegExp(
+        "(^|[^a-z0-9+#])" +
+          term.replace(/[.*+?^$()|[\]\\{}]/g, "\\$&") +
+          "(?![a-z0-9+#])",
+        "i",
+      ).test(s);
+    const req = skills.filter((w) => has(b, w));
+    return {
+      similarity: Math.round((100 * xy) / (norm(x) * norm(y))),
+      found: req.filter((w) => has(a, w)).sort(),
+      missing: req.filter((w) => !has(a, w)).sort(),
+      terms: [...y.keys()]
+        .filter((k) => !x.has(k))
+        .sort((a, b) => y.get(b) - y.get(a))
+        .slice(0, 7),
+    };
+  }
+  function matcher() {
+    $("#view").innerHTML =
+      title(
+        1,
+        "Rank up to five job descriptions against a resume. Text is processed " +
+          (mode === "python"
+            ? "on your local Python server"
+            : "inside this browser") +
+          " and is never saved to the database.",
+      ) +
+      `<div class="matchgrid"><div class="panel"><div class="row"><h3>Your resume</h3><button id="sample">Try sample</button></div><label>Paste resume text<textarea id="resume" maxlength="40000" rows="12" placeholder="Education, skills and projects…"></textarea></label><label>Or import a plain text file<input id="file" type="file" accept=".txt,text/plain"></label></div>
+ <div class="panel"><div class="row"><h3>Target jobs</h3><button id="add">Add role</button></div><div id="roles"></div></div></div><div class="actions"><button class="btn" id="analyse">Compare roles</button><button id="clear">Clear all</button></div>
+ <div id="res" aria-live="polite"></div><details><summary>What does the percentage mean?</summary><p>This TF-IDF model compares word frequency and distinctiveness in each resume and job pair using cosine similarity. Shared skills are detected separately using a fixed vocabulary. A high score means similar wording. It cannot predict the outcome of an application, verify competence or reproduce an employer’s ATS. Review the original description for requirements and add only skills you can support.</p></details>`;
+    function addRole(name = "", txt = "") {
+      const el = document.createElement("div");
+      el.className = "role";
+      el.innerHTML = `<div class="row"><input class="roleName" aria-label="Role name" maxlength="100" placeholder="Role name" value="${esc(name)}"><button aria-label="Remove role" class="discard">${icon("close")}</button></div><label>Job description<textarea maxlength="40000" rows="6" placeholder="Required skills and responsibilities…">${esc(txt)}</textarea></label>`;
+      $("#roles").append(el);
+      el.querySelector("button").onclick = () => {
+        el.remove();
+        if (!$(".role")) addRole();
+        $("#add").disabled = false;
+        $("#res").innerHTML = "";
+      };
+      $("#add").disabled = $$(".role").length >= 5;
+      $("#res").innerHTML = "";
+    }
+    addRole();
+    $("#add").onclick = () => addRole();
+    $("#file").onchange = async (e) => {
+      const f = e.target.files[0];
+      if (f) {
+        if (f.size > 140000)
+          return notes("Upload up to 40,000 characters of plain text.", true);
+        const t = await f.text();
+        if (t.length > 40000)
+          return notes("This file exceeds 40,000 characters.", true);
+        $("#resume").value = t;
+        $("#res").innerHTML = "";
+      }
+    };
+    $(".matchgrid").oninput = () => ($("#res").innerHTML = "");
+    $("#sample").onclick = () => {
+      $("#resume").value =
+        "Final-year engineering student. Python, SQL, Git, pandas, HTML and JavaScript. Built a machine learning dashboard for sales forecasting with scikit-learn and Flask. Used SQL to query sales by month.";
+      $("#roles").innerHTML = "";
+      addRole(
+        "Data analyst intern",
+        "Analyze sales using Python, SQL and pandas. Build a dashboard in Power BI. Present sales data and forecasting results.",
+      );
+      addRole(
+        "Java developer",
+        "Develop Java services with Spring Boot and PostgreSQL. Use Git, Docker and testing to maintain software.",
+      );
+    };
+    $("#clear").onclick = matcher;
+    $("#analyse").onclick = async () => {
+      const resume = $("#resume").value.trim(),
+        roles = $$(".role").map((r, i) => ({
+          name: r.querySelector("input").value.trim() || "Role " + (i + 1),
+          description: r.querySelector("textarea").value.trim(),
+        }));
+      if (!resume || roles.some((r) => !r.description))
+        return notes("Add your resume and a description for each role.", true);
+      try {
+        const results = await Promise.all(
+          roles.map(async (r) => ({
+            name: r.name,
+            ...(mode === "python"
+              ? await api("/api/match", { resume, description: r.description })
+              : match(resume, r.description)),
+          })),
+        );
+        results.sort((a, b) => b.similarity - a.similarity);
+        $("#res").innerHTML =
+          `<div class="section-title"><h2>Role comparison</h2><button id="report">Download report</button></div><small>Text similarity measures word overlap. It is not an employer score.</small>` +
+          results
+            .map(
+              (
+                r,
+              ) => `<div class="panel result"><div class="row"><h3>${esc(r.name)}</h3><b>${r.similarity}% similarity</b></div><div class="meter"><span style="width:${r.similarity}%"></span></div>
+   <strong>Matching skills</strong><div class="chips">${chips(r.found) || "No known skills overlap."}</div>
+   <strong>Skills to review</strong><div class="chips amber">${chips(r.missing) || "No missing terms in the skills list."}</div>
+   <small>Other words to review · ${esc(r.terms.join(", ") || "None")}</small>
+   <p>${r.found.length ? "Explain where you used " + esc(r.found.slice(0, 2).join(" and ")) + " in a project." : "Check the role’s core requirements before applying."} ${r.missing.length ? "Include a missing skill only if you can demonstrate it." : ""}</p></div>`,
+            )
+            .join("");
+        $("#report").onclick = () =>
+          download(
+            "role-comparison.txt",
+            results
+              .map((r) =>
+                [
+                  r.name,
+                  r.similarity + "% text similarity",
+                  "Matches: " + r.found.join(", "),
+                  "Review: " + r.missing.join(", "),
+                  "Additional terms: " + r.terms.join(", "),
+                ].join("\n"),
+              )
+              .join("\n\n"),
+          );
+        $("#res").scrollIntoView({ block: "start" });
+      } catch (e) {
+        notes(e.message, true);
+      }
+    };
+  }
+  let month = day().slice(0, 7),
+    sample = false,
+    entries = [],
+    filter = "All";
+  const categories = [
+    "Food",
+    "Transport",
+    "College",
+    "Rent",
+    "Bills",
+    "Shopping",
+    "Health",
+    "Entertainment",
+    "Salary",
+    "Allowance",
+    "Other",
+  ];
+  function ledger() {
+    $("#view").innerHTML =
+      title(
+        2,
+        "Track income, spending and budgets in Indian rupees. " +
+          (mode === "python"
+            ? "Records stay in your local SQLite database."
+            : mode === "static"
+              ? "This edition saves records in this browser."
+              : "Records are saved to your signed-in account."),
+      ) +
+      `<div class="row tools"><input type="month" aria-label="Month" id="month" value="${month}"><div class="actions"><button id="sample">${sample ? "Exit sample" : "Try sample"}</button><button id="csv">Export CSV</button><button class="btn" id="new">Add transaction</button></div></div>
+ ${sample ? '<p class="warning">Sample mode · These example records are temporary. Exit to see your own ledger.</p>' : ""}<div id="numbers"></div>
+ <div class="matchgrid"><div class="panel"><h3>Monthly budget</h3><form id="budgetform" class="row"><label>Expenses limit (₹)<input id="budget" type="number" min=".01" step=".01" max="1000000000" required placeholder="Set a budget"></label><button class="btn">Save limit</button></form><div id="progress"></div></div>
+ <div class="panel"><h3>Spending by category</h3><div id="groups"></div></div></div>
+ <div class="panel"><div class="row"><h3>Transactions</h3><select id="filter" aria-label="Filter category">${["All", ...categories].map((c) => `<option>${c}</option>`).join("")}</select></div><div id="lines"></div></div>
+ <dialog id="editor"><form id="transaction"><div class="row"><h3>Transaction</h3><button type="button" id="cancel" aria-label="Cancel">${icon("close")}</button></div>
+ <label>Type<select id="flow"><option value="expense">Expense</option><option value="income">Income</option></select></label>
+ <label>Amount (₹)<input id="amount" type="number" min=".01" max="1000000000" step=".01" required></label>
+ <label>Category<select id="category">${categories.map((c) => `<option>${c}</option>`).join("")}</select></label>
+ <label>Date<input id="date" type="date" required></label><label>Note<input id="note" maxlength="160"></label>
+ <button class="btn">Save transaction</button></form></dialog>`;
+    const base = () => (sample ? entries : records);
+    async function update(row) {
+      if (!sample) return persist(row);
+      entries = entries.filter((x) => x.id !== row.id);
+      if (!row.remove) entries.unshift(row);
+      return true;
+    }
+    function draw() {
+      const rows = base()
+        .filter(
+          (r) =>
+            r.data.kind === "transaction" && r.data.date.slice(0, 7) === month,
+        )
+        .sort((a, b) => b.data.date.localeCompare(a.data.date));
+      const sum = (f) =>
+        rows.reduce((n, x) => n + (x.data.flow === f ? x.data.amount : 0), 0);
+      const expenses = sum("expense"),
+        income = sum("income"),
+        budget =
+          base().find((r) => r.id === "budget-" + month)?.data.amount || 0;
+      $("#numbers").innerHTML = stats([
+        ["Income", money(income)],
+        ["Expenses", money(expenses)],
+        ["Net balance", money(income - expenses)],
+      ]);
+      $("#budget").value = budget ? budget / 100 : "";
+      $("#progress").innerHTML = budget
+        ? `<div class="meter ${expenses > budget ? "over" : ""}"><span style="width:${Math.min(100, (expenses / budget) * 100)}%"></span></div><b>${money(Math.abs(budget - expenses))} ${expenses > budget ? "over budget" : "left to spend"}</b><small>${Math.round((expenses / budget) * 100)}% used</small>`
+        : "<p>Set a limit for the selected month.</p>";
+      const grouped = Object.create(null);
+      rows
+        .filter((r) => r.data.flow === "expense")
+        .forEach(
+          ({ data: t }) =>
+            (grouped[t.category] = (grouped[t.category] || 0) + t.amount),
+        );
+      $("#groups").innerHTML =
+        Object.entries(grouped)
+          .sort((a, b) => b[1] - a[1])
+          .map(
+            ([k, v]) =>
+              `<div class="row cat"><span>${esc(k)}</span><div class="meter"><span style="width:${(100 * v) / expenses}%"></span></div><b>${money(v)}</b></div>`,
+          )
+          .join("") || "<p>No spending recorded this month.</p>";
+      $("#filter").value = filter;
+      const visible = rows.filter(
+        (r) => filter === "All" || r.data.category === filter,
+      );
+      $("#lines").innerHTML =
+        visible
+          .map(
+            ({ id, data: t }) =>
+              `<div class="savedrow"><div><b>${esc(t.category)}</b><small>${esc(t.date)} ${esc(t.note)}</small></div><div class="actions"><b class="${t.flow}">${t.flow === "expense" ? "−" : "+"}${money(t.amount)}</b><button data-edit="${esc(id)}">Edit</button><button data-remove="${esc(id)}">Remove</button></div></div>`,
+          )
+          .join("") ||
+        "<p>No matching transactions. Add one or try the temporary sample.</p>";
+      $$("[data-edit]").forEach(
+        (b) =>
+          (b.onclick = () => edit(rows.find((r) => r.id === b.dataset.edit))),
+      );
+      $$("[data-remove]").forEach(
+        (b) =>
+          (b.onclick = async () => {
+            if (
+              confirm("Remove this transaction?") &&
+              (await update({ id: b.dataset.remove, remove: true }))
+            )
+              draw();
+          }),
+      );
+      $("#csv").disabled = !visible.length;
+      $("#csv").onclick = () => {
+        const q = (v) =>
+          '"' +
+          (/^\s*[-+=@]/.test(v) ? "'" : "") +
+          String(v).replaceAll('"', '""') +
+          '"';
+        download(
+          "ledger-" + month + ".csv",
+          [
+            "Date,Type,Category,Amount INR,Note",
+            ...visible.map(({ data: v }) =>
+              [v.date, v.flow, v.category, (v.amount / 100).toFixed(2), v.note]
+                .map(q)
+                .join(","),
+            ),
+          ].join("\r\n"),
+          "text/csv",
+        );
+      };
+    }
+    let editing = "";
+    function edit(row) {
+      editing = row?.id || uid();
+      const data = row?.data || {
+        date: month === day().slice(0, 7) ? day() : month + "-01",
+        category: "Food",
+        flow: "expense",
+        note: "",
+      };
+      for (const k of ["flow", "date", "category", "note"])
+        $("#" + k).value = data[k];
+      $("#amount").value = data.amount ? data.amount / 100 : "";
+      $("#editor").showModal();
+    }
+    $("#new").onclick = () => edit();
+    $("#cancel").onclick = () => $("#editor").close();
+    $("#transaction").onsubmit = async (e) => {
+      e.preventDefault();
+      const data = {
+        kind: "transaction",
+        flow: $("#flow").value,
+        date: $("#date").value,
+        category: $("#category").value,
+        amount: Math.round(+$("#amount").value * 100),
+        note: $("#note").value.trim(),
+      };
+      if (await update({ id: editing, data })) {
+        month = data.date.slice(0, 7);
+        $("#month").value = month;
+        filter = "All";
+        $("#editor").close();
+        draw();
+        notes("Transaction saved");
+      }
+    };
+    $("#budgetform").onsubmit = async (e) => {
+      e.preventDefault();
+      if (
+        await update({
+          id: "budget-" + month,
+          data: {
+            kind: "budget",
+            month,
+            amount: Math.round(+$("#budget").value * 100),
+          },
+        })
+      ) {
+        draw();
+        notes("Budget saved");
+      }
+    };
+    $("#month").onchange = (e) => {
+      if (e.target.value) {
+        month = e.target.value;
+        filter = "All";
+        draw();
+      }
+    };
+    $("#filter").onchange = (e) => {
+      filter = e.target.value;
+      draw();
+    };
+    $("#sample").onclick = () => {
+      sample = !sample;
+      filter = "All";
+      entries = [
+        ["Allowance", 20000],
+        ["Rent", 6500],
+        ["Food", 1850],
+        ["Transport", 760],
+        ["Bills", 990],
+        ["College", 2260],
+      ].map(([category, n], i) => ({
+        id: uid(),
+        data: {
+          kind: "transaction",
+          date: month + "-0" + (i + 1),
+          flow: i ? "expense" : "income",
+          category,
+          amount: n * 100,
+          note: "Sample",
+        },
+      }));
+      entries.push({
+        id: "budget-" + month,
+        data: { kind: "budget", month, amount: 1500000 },
+      });
+      ledger();
+    };
+    draw();
+  }
+  function render() {
+    const key = location.hash.slice(1),
+      page = { hospital, matcher, ledger }[key];
+    root.innerHTML = `<div class="wrap">${head}<div id="view"></div>${footer}<div id="msg" role="status" hidden></div></div>`;
+    if (
+      typeof page === "function" &&
+      ["hospital", "matcher", "ledger"].includes(key)
+    ) {
+      page();
+      if (loadError && key !== "matcher") notes(loadError, true);
+      window.scrollTo(0, 0);
+    } else {
+      $("#view").innerHTML = front();
+      art("General");
+      $$("[data-unit]").forEach((b) => (b.onclick = () => art(b.dataset.unit)));
+      if (key === "work" || key === "about") $("#" + key).scrollIntoView();
+      else window.scrollTo(0, 0);
+    }
+  }
+  await refresh();
+  render();
+  window.addEventListener("hashchange", render);
+})();
+</script>
+  </body>
+</html>

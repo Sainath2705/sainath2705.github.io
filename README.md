@@ -1,23 +1,13 @@
-# Sainath’s portfolio
+# Sainath · AI and software projects
 
-[Explore the portfolio](https://sainath2705.github.io/)
+Open **index.html** in a modern browser to try the three interactive demos. No account or API key is required. The standalone version stores scenarios and transactions only in the current browser. Use example data on shared computers.
 
-Three interactive demos run in the browser without a database, an account or real payments.
-
-| Demo | Try it | Original project |
+| Project | What to try | Implementation |
 | --- | --- | --- |
-| [CanteenIQ](https://sainath2705.github.io/canteen.html) | Choose a scenario and download a preparation plan | [CanteenIQ source](https://github.com/Sainath2705/college_canteen_waste_management) |
-| [Retail Intelligence](https://sainath2705.github.io/retail.html) | Compare monthly revenue and model scores | [Dashboard source](https://github.com/Sainath2705/Retail_store_data_analysis) |
-| [Stall 42](https://sainath2705.github.io/stall.html) | Place a sample order and move it through the kitchen queue | [Ordering source](https://github.com/Sainath2705/Food-stall) |
+| Hospital resource allocation | Change the number of beds and examine the seven-day shortfall | Ridge regression on synthetic data, saved scenarios |
+| Resume and job matcher | Compare one resume with several job descriptions | TF-IDF, cosine similarity, skill matching |
+| Personal finance tracker | Try the sample month, set a budget and export categories | Integer paise, month filters, CSV export |
 
-## Preview locally
+[Open the Python and SQLite implementation](projects/README.md) for setup, automated tests and the model evaluation. The Python edition runs on your own computer. The browser edition uses JavaScript for inference and keeps resume text in memory.
 
-Run `python -m http.server 8000 --bind 127.0.0.1` in this directory and open [the local preview](http://127.0.0.1:8000/). Use **Change plot** to switch between three mathematical illustrations.
-
-## Data and limitations
-
-- [generate.py](generate.py) prepares the canteen plans from 300 sample days and fits retail models on [synthetic sales records](sample_sales_data.csv). The site loads the results from [scenarios.js](scenarios.js).
-- To regenerate, check out the two linked Python projects. Install their Flask and model dependencies in a virtual environment. Run `python generate.py ../college_canteen_waste_management ../Retail_store_data_analysis` using paths to your checkouts. The retail model uses the ME frequency available in pandas 2.2. Keep the generated CSV and scenario data together.
-- Both retail models have negative R² on the example’s three-month holdout. The chart demonstrates the workflow. Its forecast is unsuitable for business planning.
-- The ordering demo simulates payment. Orders stay in memory until the tab reloads.
-- See [font licenses](font-licenses.txt) for DM Sans and Fraunces.
+The capacity model is for education. Its data and staffing assumptions are synthetic.

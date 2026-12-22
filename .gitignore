@@ -1,0 +1,10 @@
+*.sqlite*
+*.db
+*.csv
+*.pdf
+*.docx
+.env*
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
